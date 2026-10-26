@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="tilemap2dprocedural.vcxproj" Id="acaedf59-2c75-4f02-bf4e-2f1e7d8640e4" />
+</Solution>

@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="APerfectGame.vcxproj" Id="1acac25c-3414-443a-b33c-5baf2335cdaa" />
+</Solution>

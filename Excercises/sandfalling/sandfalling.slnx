@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="sandfalling.vcxproj" Id="fe55574c-d730-4fcf-b17c-9d99b8c95bbf" />
+</Solution>

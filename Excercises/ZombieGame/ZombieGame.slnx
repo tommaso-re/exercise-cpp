@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="ZombieGame.vcxproj" Id="a4c25c64-e67b-48a2-bc23-819f99158e0a" />
+</Solution>
