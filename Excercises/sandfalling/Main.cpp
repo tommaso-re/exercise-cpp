@@ -13,7 +13,7 @@ constexpr short right_wall = 40;
 
 object world[ceiling][right_wall];
 
-
+std::string frame;
 
 
 void fall(short x, short y)
@@ -43,6 +43,7 @@ void fall(short x, short y)
 
 int main()
 {
+	//init
 	for (short x = 0; x >= right_wall - 1; x++)
 	{
 		for (short y = 0; y >= ceiling - 1; y++)
@@ -51,37 +52,49 @@ int main()
 		}
 	}
 
+	int a = 0;
+
 	while (true)
 	{
-		world[15][20] = object::sand;
+		frame = "";
 
-		
-
-		for (short x = right_wall - 1; x > 0; x--)
+		//spawning
+		if (a % 2 == 0)
 		{
-			for (short y = ceiling - 1; y > 0; y--)
+			world[15][20] = object::sand;
+			world[17][20] = object::sand;
+		}
+		a++;
+		
+		//updating
+		for (short x = 0; x < right_wall - 1; x++)
+		{
+			for (short y = 0 ; y < ceiling - 1; y++)
 			{
 				fall(x, y);
 			}
 		}
 
-		for (short y = ceiling - 1; y > 0; y--)
+		//printing
+		for (short y = ceiling - 1; y >= 0; y--)
 		{
-			for (short x = right_wall - 1; x > 0; x--)
+			for (short x = right_wall - 1; x >= 0; x--)
 			{
 				if (world[x][y] == object::nothing)
 				{
-					std::cout << "~";
+					frame.push_back(' ');
 				}
 				else
 				{
-					std::cout << "#";
+					frame.push_back('#');
 				}
-					
+
 			}
-			std::cout << std::endl;
+			frame.push_back('\n');
 		}
-		Sleep(1000);
+		std::cout << frame;
+
+		Sleep(100);
 		system("cls");
 
 	}
