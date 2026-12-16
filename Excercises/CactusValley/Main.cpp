@@ -106,43 +106,44 @@ int main()
 	World world;
 	Player player;
 
-
-	
-	std::string buffer = "";
-
-	
-	for (short y = player.y + camera_size ; y <= player.y - camera_size; y--)
+	while (true)
 	{
-		for (short x = player.x - camera_size; x >= player.x + camera_size; x++)
+
+		std::string buffer = "";
+
+
+		for (short y = player.y + camera_size; y >= player.y - camera_size; y--)
 		{
-			if (x == player.x && y == player.y)
+			for (short x = player.x - camera_size; x <= player.x + camera_size; x++)
 			{
-				buffer.push_back('@');
-			}
-			else if (world.map[getPos(x, y)] == terrain::sand)
-			{
-				buffer.push_back('-');
-			}
-			else if (world.map[getPos(x, y)] == terrain::water)
-			{
-				buffer.push_back('~');
-			}
-			else if (world.map[getPos(x, y)] == terrain::cactus)
-			{
-				buffer.push_back('#');
-			}
-			
+				if (x == player.x && y == player.y)
+				{
+					buffer.push_back('@');
+				}
+				else if (world.map[getPos(x, y)] == terrain::sand)
+				{
+					buffer.push_back('-');
+				}
+				else if (world.map[getPos(x, y)] == terrain::water)
+				{
+					buffer.push_back('~');
+				}
+				else if (world.map[getPos(x, y)] == terrain::cactus)
+				{
+					buffer.push_back('#');
+				}
 
+
+			}
+			buffer.push_back('\n');
 		}
-		buffer.push_back('\n');
+
+
+		std::cout << buffer;
+
+		Sleep(1000);
+		system("cls");
 	}
-	
-
-	std::cout << buffer;
-
-	Sleep(1000);
-	system("cls");
-	std::cin.get();
 }
 
 
