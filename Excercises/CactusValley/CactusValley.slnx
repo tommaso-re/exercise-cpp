@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="CactusValley.vcxproj" />
+  <Project Path="CactusValley.vcxproj" Id="5fde878f-a4d7-4169-bf39-24bd640855f8" />
 </Solution>
