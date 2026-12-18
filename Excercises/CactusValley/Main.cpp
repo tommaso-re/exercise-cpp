@@ -233,6 +233,10 @@ int main()
 	World world;
 	Player player(world.map, c_x_player_position, c_y_player_position, c_x_player_speed, c_x_player_speed);
 
+	HANDLE hOut = GetStdHandle(STD_OUTPUT_HANDLE);
+	COORD home = { 0,0 };
+
+
 	while (true)
 	{
 		//input handling
@@ -250,7 +254,7 @@ int main()
 				if (x == player.x && y == player.y)
 				{
 					
-					buffer.append("\033[37m@");
+					buffer.append("\033[97m@");
 				}
 				else if (world.map[getPos(x, y)] == terrain::sand)
 				{
@@ -258,11 +262,11 @@ int main()
 				}
 				else if (world.map[getPos(x, y)] == terrain::water)
 				{
-					buffer.append("\033[34m~");
+					buffer.append("\033[94m~");
 				}
 				else if (world.map[getPos(x, y)] == terrain::cactus)
 				{
-					buffer.append("\033[32m*");
+					buffer.append("\033[92m*");
 				}
 
 
@@ -270,11 +274,11 @@ int main()
 			buffer.push_back('\n');
 		}
 
-		system("cls");
+		SetConsoleCursorPosition(hOut, home);
 
 		std::cout << buffer;
 
-		Sleep(16.7);
+		Sleep(20);
 		
 	}
 }
