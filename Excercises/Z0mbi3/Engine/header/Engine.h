@@ -1,6 +1,9 @@
 #pragma once
 
-namespace engine 
+namespace sep //standard engine programs i know its a silly name but common i dont have immagination right now!
 {
-	void Test();
+#include "core.h"
+#include "vec2.h"
+#include "math.h"
+#include "collision.h"
 }

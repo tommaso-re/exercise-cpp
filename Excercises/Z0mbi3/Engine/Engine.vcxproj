@@ -143,10 +143,16 @@
     </Manifest>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClCompile Include="src\Engine.cpp" />
+    <ClCompile Include="src\collision.cpp" />
+    <ClCompile Include="src\math.cpp" />
+    <ClCompile Include="src\vec2.cpp" />
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="header\Engine.h" />
+    <ClInclude Include="header\collision.h" />
+    <ClInclude Include="header\core.h" />
+    <ClInclude Include="header\engine.h" />
+    <ClInclude Include="header\math.h" />
+    <ClInclude Include="header\vec2.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
