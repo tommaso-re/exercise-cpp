@@ -1,24 +1,28 @@
 #pragma once
 #include "core.h"
 
-struct Vec2
+namespace eng
 {
-	f32 x, y;
 
-	Vec2();
-	
-	Vec2(float x, float y);
+	struct Vec2
+	{
+		f32 x, y;
 
-	void Add(f32 X, f32 Y);
-	
-	void Sub(f32 X, f32 Y);
-	
-	void Add(Vec2 vec);
-	
-	void Sub(Vec2 vec);
-	
-	void Zero();
-	
-};
+		Vec2();
 
-f32 Length(Vec2 vec);
+		Vec2(float x, float y);
+
+		void Add(f32 X, f32 Y);
+
+		void Sub(f32 X, f32 Y);
+
+		void Add(Vec2 vec);
+
+		void Sub(Vec2 vec);
+
+		void Zero();
+
+	};
+
+	f32 Length(Vec2 vec);
+}

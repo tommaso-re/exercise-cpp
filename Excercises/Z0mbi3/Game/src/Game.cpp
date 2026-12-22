@@ -7,5 +7,5 @@
 
 int main()
 {
-	sep::f32 a = sep::sqrt(9.0f);
+	eng::f32 a = eng::sqrt(9.01f);
 }
