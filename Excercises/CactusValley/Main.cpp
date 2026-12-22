@@ -231,7 +231,7 @@ struct World
 int main()
 {
 	World world;
-	Player player(world.map, c_x_player_position, c_y_player_position, c_x_player_speed, c_x_player_speed);
+	Player player(world.map, c_x_player_position, c_y_player_position, c_x_player_speed, c_y_player_speed);
 
 	HANDLE hOut = GetStdHandle(STD_OUTPUT_HANDLE);
 	COORD home = { 0,0 };
@@ -258,7 +258,7 @@ int main()
 				}
 				else if (world.map[getPos(x, y)] == terrain::sand)
 				{
-					buffer.append("\033[33m`");
+					buffer.append("\033[33m'");
 				}
 				else if (world.map[getPos(x, y)] == terrain::water)
 				{
