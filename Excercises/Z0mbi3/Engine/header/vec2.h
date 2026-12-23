@@ -25,4 +25,7 @@ namespace eng
 	};
 
 	f32 Length(Vec2 vec);
+
+	f32 Distance(Vec2 v1, Vec2 v2);
+
 }

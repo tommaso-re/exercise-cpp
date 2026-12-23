@@ -12,7 +12,7 @@ namespace eng
             for anyone that is in the same problem my advice is:
             if your trying to find an intrinsics for the job you wanna do stack overflow is an amazing place but also the intel documentation
             than you need to understand other things like __m128 you can treat it like a block of contiguos memory of size 128bit just treat it like a data type
-            to create it just think of the heap with the heap you call new here you have different methods but the principle is using
+            to create it just think of the heap: (with the heap you call new) here you have different methods but the principle is using
             -1 _mm_set_ss
             notice that we have 2 s the first one indicates one FLOAT input so only 32 out of the 128bit is used
             -2 _mm_set_ps
@@ -31,7 +31,7 @@ namespace eng
             ok so this SIMD where invented for many reason but 1 of the most relevant is graphics processing
             oh and from what i understood before SSE there was MMX which was for integers so it didnt became popular
 
-            amd on august whith the launch of the new atlon implemeted SSE too
+            amd on august whith the launch of the new atlon xp implemeted SSE too
 
             intel with its pentium had 8 register (the one we used down __m128) register 0-7 so in total 1024 bits
             amd 16 register so 2048 bits but the registers  form 8-15 were only accessible in 64bit operating mode which i dont know what it means i will research in the future

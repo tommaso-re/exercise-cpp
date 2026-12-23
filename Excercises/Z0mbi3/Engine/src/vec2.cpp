@@ -43,6 +43,12 @@ namespace eng
 
 	f32 Length(Vec2 vec)
 	{
-		return sqrt(vec.x * vec.x + vec.y * vec.y);
+		return eng::sqrt(vec.x * vec.x + vec.y * vec.y);
+	}
+
+	f32 Distance(Vec2 v1, Vec2 v2)
+	{
+		return eng::Length(Vec2(v1.x - v2.x, v1.y - v2.y));
 	}
 }
+
